@@ -2,7 +2,8 @@
 
 A chat-based AI agent that reads data from Google Sheets, analyzes it on request, and emails the findings as a formatted HTML report. Built in [n8n](https://n8n.io) with OpenAI, Google Sheets and Gmail.
 
-![Workflow architecture](images/workflow.png)
+![Workflow architecture]<img width="801" height="357" alt="Screenshot 2026-12-29 224149" src="https://github.com/user-attachments/assets/d829456d-3e03-428c-af5a-704fc265fb4b" />
+
 
 ## Features
 
@@ -28,7 +29,8 @@ Flow: **Chat message → AI Agent → read sheet → analyze → reply in chat �
 
 A city-wise report of unique customers and total revenue, generated and emailed by the agent:
 
-![Emailed report](images/email-report.png)
+![Emailed report]<img width="826" height="645" alt="Screenshot 2026-12-29 224254" src="https://github.com/user-attachments/assets/a942b6ce-aada-40cd-834c-8abc28971f7b" />
+
 
 ## Example prompts
 
